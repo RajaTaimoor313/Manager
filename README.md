@@ -1,0 +1,2 @@
+# manager
+personal finance app
